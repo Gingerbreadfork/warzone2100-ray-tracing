@@ -6,6 +6,27 @@
 
 <p align="center">Warzone 2100 is a <b>free, open source, 3D real-time strategy game</b> with a story-driven single-player campaign, online multi-player, offline skirmish, and more.</p>
 
+# ⚠️ About this fork: Ray-Traced Shadows
+
+This is an **experimental fork** that adds **ray-traced sun shadows, contact
+shadows (ambient occlusion), point-light shadows, and water reflection
+occlusion** to Warzone 2100, using Vulkan ray queries on GPUs with hardware
+ray tracing support.
+
+Does a 1999 RTS *need* hardware ray
+tracing? Absolutely not. Is it still kinda cool watching a muzzle flash throw
+real shadows off a cliff face? Absolutely yes. This exists purely for fun.
+
+All credit for the actual game goes to the [Warzone 2100 Project](https://wz2100.net/)
+team and its contributors, who have kept this classic alive and thriving as
+free software for over two decades. Go play the real thing at
+[wz2100.net](https://wz2100.net/) — and if you want shiny, unnecessary shadows
+on top of it, you're in the right place.
+
+**To try it:** build from this repo, select the **Vulkan** graphics backend,
+and enable **Ray-Traced Shadows** in Graphics options (requires a GPU with
+hardware ray tracing — RTX 20-series / RX 6000 / Arc, or newer).
+
 # Highlights
 
 - Remastered single-player campaign with expanding persistent bases, away missions, and more
